@@ -1,19 +1,49 @@
-# N.O.V.A. 3 (Android Port)
+# NOVA3 — Android
 
-Porting **N.O.V.A. 3** (`GloftNV3M`, J2ME 480x800 Samsung GT-S8000) menjadi aplikasi Android native (`com.gameloft.nova3`) dengan tampilan fullscreen landscape, akselerasi GPU (`lockHardwareCanvas`), kontrol layar sentuh penuh + tombol virtual opsional, dan menu Cheat.
+Port komunitas edisi Java ME untuk Android dengan tampilan layar penuh, kontrol sentuh, dan menu cheat.
+
+**[Unduh NOVA3-v1.0.1.apk](NOVA3-v1.0.1.apk)** · Android 5.0 ke atas
+
+N.O.V.A. 3 (Gameloft) — game Java ME yang diport native ke Android. Bytecode asli game dijalankan di atas runtime J2ME kustom, bukan emulator dan bukan remake.
+
+## Screenshot
+
+| Gameplay | Menu |
+|---|---|
+| ![gameplay](screenshots/gameplay.png) | ![menu](screenshots/menu.png) |
+
+| Cheat Panel | Title |
+|---|---|
+| ![cheat-panel](screenshots/cheat-panel.png) | ![title](screenshots/title.png) |
 
 ## Fitur
-- **Fullscreen Landscape (800x480)** dengan rotasi `-90°` dari buffer S8000 dan opsi rasio aspek asli.
-- **Layar Sentuh Penuh + Gamepad Virtual Opsional** (toggle via **⚙ OPSI**).
-- **Akselerasi GPU** untuk rendering cepat tanpa lag.
-- **Menu ⚡ CHEAT**: Buka Semua Level & Misi (`a.T`, `a.b[]`), Isi Penuh Amunisi (`999`), Auto-Refill Amunisi.
-- **Menu ⚙ OPSI**: Atur mode layar, kecepatan FPS (15–30 FPS), tombol virtual, getar tombol, dan Softkey (LSK/RSK).
 
-## Download APK
-Unduh **`NOVA3.apk`** (`3.9 MB`) dari halaman [Releases](https://github.com/GUPRON98/NOVA3-Android/releases/latest) atau langsung dari root repository ini.
+- Layar penuh stretch mengikuti HP yang menginstal, tanpa letterbox dan tanpa band hitam.
+- Rotasi otomatis sensor dua arah mengikuti orientasi game.
+- Kontrol sentuh bawaan game, tombol overlay hanya untuk aksi yang tidak bisa dilakukan sentuh dan Back.
+- Tombol Back Android state-aware: pause saat gameplay, resume dari pause, kembali saat di menu.
+- Save RMS asli dipertahankan.
+- Tanpa izin internet, bisa dimainkan offline penuh.
 
-## Build dari Source
-```bash
-./build_apk.sh
-```
-Output APK: `NOVA3.apk` (dan `/sdcard/ai/NOVA3.apk`).
+## Menu Cheat
+
+Tekan tombol **★ CHEAT** (bisa digeser) untuk membuka panel cheat berbahasa Indonesia:
+
+- Kebal (God Mode)
+- Nyawa Penuh
+- Granat Maks
+- Amunisi Maks
+- Ganti Senjata
+- Bonus Biru Maks
+- Skill Bebas
+- Nyawa Cadangan 99
+- Buka Semua Level
+- SEMUA CHEAT
+
+## Instalasi dan cara pakai
+
+1. Unduh **NOVA3-v1.0.1.apk** dari repo ini.
+2. Buka APK dan ikuti petunjuk pemasangan Android.
+3. Mainkan langsung, tidak perlu internet dan tidak perlu login.
+
+Ini adalah port komunitas.
